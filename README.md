@@ -1,6 +1,6 @@
 <h2 align="center"> Hi, I'm Luis Hernandez 👋 <br/> </h2> 
 <br/>
-<p align="center"> <samp>Hi, My name is Luis Manuel Hernandez. I am a systems engineering student at the Francisco de Paula Santander University located in Ocaña. I want to be at the bleeding edge of technology. 📚📈🔬, and I'm also a competitive programmer 🤩 🎈. In my repos you'll find projects created using
+<p align="center"> <samp>Hi, My name is Luis Manuel Hernandez. I am systems engineer from the Francisco de Paula Santander University located in Ocaña. I want to be at the bleeding edge of technology. 📚📈🔬, and I'm also a competitive programmer 🤩 🎈. In my repos you'll find projects created using
 <br/>
 <br/>
 <br/>
